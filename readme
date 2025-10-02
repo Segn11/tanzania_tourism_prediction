@@ -1,0 +1,31 @@
+🇹🇿 Tanzania Tourism Prediction
+
+Predict how much a tourist will spend when visiting Tanzania using machine learning.
+
+🧠 Objective
+
+Build a regression model to estimate total_cost from tourism survey data. The goal is to support tour operators and the Tanzania Tourism Board with expense prediction.
+
+📊 Data
+
+Features: group_size, mainland_nights, zanzibar_nights, country, purpose, etc.
+
+Target: total_cost
+
+Evaluation: Mean Absolute Error (MAE)
+
+🔧 Approach
+
+EDA and outlier detection (IQR method)
+
+Missing value treatment
+
+Feature engineering (e.g. cost per night, solo traveler flag)
+
+Categorical encoding
+
+Models used: LightGBM, XGBoost, CatBoost
+
+Hyperparameter tuning with Optuna
+
+Cross-validation for evaluation
